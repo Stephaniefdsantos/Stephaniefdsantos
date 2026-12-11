@@ -11,7 +11,6 @@ Aparece no topo do perfil porque o repositório tem o mesmo nome do username:
   <a href="https://soaitrust.com"><img src="https://img.shields.io/badge/SoAITrust-0a7c3c?style=for-the-badge&logoColor=white"/></a>
   <a href="https://stephaniefdsantos.github.io"><img src="https://img.shields.io/badge/Portfólio-13231d?style=for-the-badge&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/stephanie-fsantos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:stephanie.fdsantos@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
